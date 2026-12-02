@@ -469,7 +469,9 @@ class OCPPipelineMatcher(ConfidenceMatcherPipeline, OVOSAbstractApplication):
         """ exact matches only, handles playback control
         recommended after high confidence intents pipeline stage """
 
-        if not len(self.skill_aliases):  # skill_id registered when skills load
+        if not len(self.skill_aliases) and not len(self.media_providers):
+            # skill_id registered when skills load, in-process MediaProviders
+            # live in self.media_providers instead
             return None  # dont waste compute cycles, no media skills -> no match
 
         lang = self._get_closest_lang(lang)
