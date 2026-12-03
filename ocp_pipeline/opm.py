@@ -1203,8 +1203,12 @@ class OCPPipelineMatcher(ConfidenceMatcherPipeline, OVOSAbstractApplication):
 
         # filter based on available stream extractors
         player = self.get_player(message)
+        # available_extractors() already ends a stream extractor id in "//"
+        # ("news//"), so strip it before adding it, or "news//https://..."
+        # results are dropped as needing an unavailable plugin
         valid_starts = ["/", "http://", "https://", "file://"] + \
-                       [f"{sei}//" for sei in player.available_extractors]
+                       [f"{sei.rstrip('/')}//" for sei in player.available_extractors
+                        if sei.rstrip("/")]
         if self.config.get("filter_SEI", True):
             # TODO - also check inside playlists
             bad_seis = [r for r in results if isinstance(r, MediaEntry) and
