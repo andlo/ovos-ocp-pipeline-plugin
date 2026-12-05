@@ -1,3 +1,26 @@
+vis O C P
+vis O C P hjemmeside
+vis O C P hjemmeskærm
+vis O C P menu
+vis OCP
+vis OCP hjemmeside
+vis OCP hjemmeskærm
+vis OCP menu
+vis common play menu
+vis fælles afspilning menu
+vis gui katalog
+vis gui menu
+vis medie katalog
+vis medie menu
+vis medieafspiller menu
+vis musik katalog
+vis musik menu
+vis open voice os afspiller menu
+vis open voice os medieafspiller menu
+vis ovos afspiller menu
+vis ovos medieafspiller menu
+vis video katalog
+vis video menu
 åben O C P
 åben O C P afspiller
 åben O C P hjemmeside
@@ -10,12 +33,17 @@
 åben OCP hjemmeskærm
 åben OCP medieafspiller
 åben OCP menu
+åben afspilleren
 åben common afspiller
 åben common medieafspiller
+åben common play
+åben common play hjemmeside
+åben common play hjemmeskærm
+åben common play menu
+åben fælles afspilning
 åben fælles afspilning hjemmeside
 åben fælles afspilning hjemmeskærm
 åben fælles afspilning menu
-åben fælles afspilning
 åben gui afspiller
 åben gui afspilning
 åben gui færdigheder
@@ -26,14 +54,31 @@
 åben medie færdigheder
 åben medie katalog
 åben medie menu
+åben medieafspiller
+åben medieafspiller hjemmeside
+åben medieafspiller hjemmeskærm
+åben medieafspiller menu
+åben medieafspilleren
+åben mediekataloget
 åben musik afspiller
 åben musik afspilning
 åben musik færdigheder
 åben musik katalog
 åben musik menu
+åben musikkataloget
 åben open voice os afspiller
+åben open voice os afspiller hjemmeside
+åben open voice os afspiller hjemmeskærm
+åben open voice os afspiller menu
+åben open voice os fælles afspilning
 åben open voice os medieafspiller
+åben open voice os medieafspiller hjemmeside
+åben open voice os medieafspiller hjemmeskærm
+åben open voice os medieafspiller menu
 åben ovos afspiller
+åben ovos afspiller hjemmeside
+åben ovos afspiller hjemmeskærm
+åben ovos afspiller menu
 åben ovos almindelig afspilning hjemmeside
 åben ovos almindelig afspilning hjemmeskærm
 åben ovos almindelig afspilning menu
@@ -47,7 +92,65 @@
 åben video færdigheder
 åben video katalog
 åben video menu
-åben open voice os fælles afspilning
-åben open voice os afspiller hjemmeside
-åben open voice os afspiller hjemmeskærm
-åben open voice os afspiller menu
+åben videokataloget
+åbn O C P
+åbn O C P hjemmeside
+åbn O C P hjemmeskærm
+åbn O C P menu
+åbn OCP
+åbn OCP hjemmeside
+åbn OCP hjemmeskærm
+åbn OCP menu
+åbn afspilleren
+åbn common play
+åbn common play hjemmeside
+åbn common play hjemmeskærm
+åbn common play menu
+åbn fælles afspilning
+åbn fælles afspilning hjemmeside
+åbn fælles afspilning hjemmeskærm
+åbn fælles afspilning menu
+åbn gui afspiller
+åbn gui afspilning
+åbn gui færdigheder
+åbn gui katalog
+åbn gui menu
+åbn medie afspiller
+åbn medie afspilning
+åbn medie færdigheder
+åbn medie katalog
+åbn medie menu
+åbn medieafspiller
+åbn medieafspiller hjemmeside
+åbn medieafspiller hjemmeskærm
+åbn medieafspiller menu
+åbn medieafspilleren
+åbn mediekataloget
+åbn musik afspiller
+åbn musik afspilning
+åbn musik færdigheder
+åbn musik katalog
+åbn musik menu
+åbn musikkataloget
+åbn open voice os afspiller
+åbn open voice os afspiller hjemmeside
+åbn open voice os afspiller hjemmeskærm
+åbn open voice os afspiller menu
+åbn open voice os medieafspiller
+åbn open voice os medieafspiller hjemmeside
+åbn open voice os medieafspiller hjemmeskærm
+åbn open voice os medieafspiller menu
+åbn ovos afspiller
+åbn ovos afspiller hjemmeside
+åbn ovos afspiller hjemmeskærm
+åbn ovos afspiller menu
+åbn ovos medieafspiller
+åbn ovos medieafspiller hjemmeside
+åbn ovos medieafspiller hjemmeskærm
+åbn ovos medieafspiller menu
+åbn video afspiller
+åbn video afspilning
+åbn video færdigheder
+åbn video katalog
+åbn video menu
+åbn videokataloget
