@@ -1,5 +1,18 @@
+afspil lydbogen {query}
 læs bog {query}
+læs bogen {query}
+læs højt fra bog {query}
+læs højt fra bogen {query}
+læs højt fra lydbog {query}
+læs højt fra lydbogen {query}
 læs lydbog {query}
+læs lydbogen {query}
+læs op bog {query}
+læs op bogen {query}
+læs op lydbog {query}
+læs op lydbogen {query}
 læs {query}
 læs {query} bog
+læs {query} højt
 læs {query} lydbog
+læs {query} op
