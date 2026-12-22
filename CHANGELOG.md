@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.5.9a2](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/tree/1.5.9a2) (2026-12-22)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/compare/1.5.9a1...1.5.9a2)
+
+**Merged pull requests:**
+
+- chore\(deps\): raise ovos-media-classifier cap to \<2.0.0 [\#198](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/pull/198) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [1.5.9a1](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/tree/1.5.9a1) (2026-12-22)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/compare/1.5.8a1...1.5.9a1)
@@ -360,10 +368,6 @@
 ## [1.1.16](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/tree/1.1.16) (2025-06-09)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/compare/1.1.16a1...1.1.16)
-
-**Merged pull requests:**
-
-- Release 1.1.16a1 [\#95](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/pull/95) ([github-actions[bot]](https://github.com/apps/github-actions))
 
 ## [1.1.16a1](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/tree/1.1.16a1) (2025-06-09)
 
