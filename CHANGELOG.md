@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.5.9a3](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/tree/1.5.9a3) (2026-12-22)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/compare/1.5.9a2...1.5.9a3)
+
+**Merged pull requests:**
+
+- fix\(locale\): a bare 'put' verb is not a play request \(it-IT, ca-ES, pt-PT\) [\#197](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/pull/197) ([andlo](https://github.com/andlo))
+
 ## [1.5.9a2](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/tree/1.5.9a2) (2026-12-22)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/compare/1.5.9a1...1.5.9a2)
@@ -363,7 +371,6 @@
 **Merged pull requests:**
 
 - Release 1.1.17a1 [\#99](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/pull/99) ([github-actions[bot]](https://github.com/apps/github-actions))
-- fix: drop remnants from ovos-classifiers [\#97](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/pull/97) ([JarbasAl](https://github.com/JarbasAl))
 
 ## [1.1.16](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/tree/1.1.16) (2025-06-09)
 
