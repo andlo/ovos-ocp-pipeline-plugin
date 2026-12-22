@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.5.9a1](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/tree/1.5.9a1) (2026-12-22)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/compare/1.5.8a1...1.5.9a1)
+
+**Merged pull requests:**
+
+- fix: emit OCP length in milliseconds [\#199](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/pull/199) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+- translate\(da-DK\): extend OCP intents and vocab [\#195](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/pull/195) ([andlo](https://github.com/andlo))
+- fix: keep results for an installed stream extractor [\#194](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/pull/194) ([andlo](https://github.com/andlo))
+- fix: match\_high with MediaProviders and no OCP skills [\#193](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/pull/193) ([andlo](https://github.com/andlo))
+- fix: a bare "stop" stops what OCP plays [\#192](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/pull/192) ([andlo](https://github.com/andlo))
+
 ## [1.5.8a1](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/tree/1.5.8a1) (2026-10-22)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/compare/1.5.7a1...1.5.8a1)
@@ -357,33 +369,17 @@
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/compare/1.1.15...1.1.16a1)
 
-**Merged pull requests:**
-
-- fix:  deprecated\_code\_import\_error [\#94](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/pull/94) ([JarbasAl](https://github.com/JarbasAl))
-
 ## [1.1.15](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/tree/1.1.15) (2025-06-08)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/compare/1.1.15a1...1.1.15)
-
-**Merged pull requests:**
-
-- Release 1.1.15a1 [\#93](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/pull/93) ([github-actions[bot]](https://github.com/apps/github-actions))
 
 ## [1.1.15a1](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/tree/1.1.15a1) (2025-06-08)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/compare/1.1.14...1.1.15a1)
 
-**Merged pull requests:**
-
-- fix: compatibility with ovos-workshop 7.X.X and ovos-plugin-manager 1.X.X [\#92](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/pull/92) ([JarbasAl](https://github.com/JarbasAl))
-
 ## [1.1.14](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/tree/1.1.14) (2025-06-07)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/compare/1.1.14a5...1.1.14)
-
-**Merged pull requests:**
-
-- Release 1.1.14a5 [\#91](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/pull/91) ([github-actions[bot]](https://github.com/apps/github-actions))
 
 ## [1.1.14a5](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/tree/1.1.14a5) (2025-06-07)
 
@@ -393,19 +389,9 @@
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/compare/1.1.14a3...1.1.14a4)
 
-**Merged pull requests:**
-
-- nl-nl translation [\#90](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/pull/90) ([gitlocalize-app[bot]](https://github.com/apps/gitlocalize-app))
-- nl-nl translation [\#89](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/pull/89) ([gitlocalize-app[bot]](https://github.com/apps/gitlocalize-app))
-
 ## [1.1.14a3](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/tree/1.1.14a3) (2025-06-07)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/compare/1.1.14a2...1.1.14a3)
-
-**Merged pull requests:**
-
-- Release 1.1.14a3 [\#88](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/pull/88) ([github-actions[bot]](https://github.com/apps/github-actions))
-- nl-nl translation [\#87](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/pull/87) ([gitlocalize-app[bot]](https://github.com/apps/gitlocalize-app))
 
 ## [1.1.14a2](https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin/tree/1.1.14a2) (2025-06-05)
 
