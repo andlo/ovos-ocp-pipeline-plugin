@@ -31,12 +31,18 @@ class TestBridge(unittest.TestCase):
         self.assertEqual(d["uri"], "https://music/black")
         self.assertEqual(d["title"], "Black Album")
         self.assertEqual(d["artist"], "Metallica")
-        self.assertEqual(d["length"], 3600)
+        self.assertEqual(d["length"], 3600000)
         # media_type is folded back to the legacy ovos_utils.ocp taxonomy
         self.assertEqual(d["media_type"], OCPMediaType.MUSIC)
         self.assertEqual(d["playback"], OCPPlaybackType.AUDIO)
         self.assertEqual(d["match_confidence"], 85)
         self.assertEqual(d["skill_id"], "mock.music")
+
+    def test_unknown_runtime_is_minus_one(self):
+        rel = _make_release("Live Radio", MVMediaType.RADIO, "u", 0.9,
+                            runtime=None)
+        d = bridge.release_to_ocp_result(rel, "p")
+        self.assertEqual(d["length"], -1)
 
     def test_confidence_clamped_and_scaled(self):
         rel = _make_release("x", MVMediaType.MUSIC, "u", 1.0)
