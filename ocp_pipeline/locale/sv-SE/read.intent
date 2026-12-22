@@ -1,0 +1,3 @@
+(läs|läs upp|läs högt ur) [(boken|ljudboken|bok|ljudbok)] {query}
+läs {query} [(högt|bok|ljudbok)]
+spela ljudboken {query}
